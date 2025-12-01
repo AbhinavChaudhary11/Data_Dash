@@ -1,0 +1,32 @@
+Date,Product,Category,Sales,Quantity,Region
+2023-01-01,Widget A,Electronics,1250.50,15,North
+2023-01-02,Gadget B,Electronics,890.25,8,South
+2023-01-03,Tool C,Hardware,450.75,5,East
+2023-01-04,Widget A,Electronics,1120.00,14,West
+2023-01-05,Accessory D,Electronics,225.50,3,North
+2023-01-06,Tool C,Hardware,675.25,7,South
+2023-01-07,Gadget B,Electronics,980.75,9,East
+2023-01-08,Widget A,Electronics,1350.00,16,West
+2023-01-09,Accessory D,Electronics,180.25,2,North
+2023-01-10,Tool C,Hardware,520.50,6,South
+2023-02-01,Widget A,Electronics,1400.75,17,East
+2023-02-02,Gadget B,Electronics,920.00,9,West
+2023-02-03,Tool C,Hardware,580.25,6,North
+2023-02-04,Widget A,Electronics,1280.50,15,South
+2023-02-05,Accessory D,Electronics,210.75,3,East
+2023-02-06,Gadget B,Electronics,1050.25,10,West
+2023-02-07,Tool C,Hardware,625.00,7,North
+2023-02-08,Widget A,Electronics,1450.00,18,South
+2023-02-09,Accessory D,Electronics,195.50,2,East
+2023-02-10,Gadget B,Electronics,1100.75,11,West
+2023-03-01,Widget A,Electronics,1500.25,19,North
+2023-03-02,Tool C,Hardware,680.50,8,South
+2023-03-03,Gadget B,Electronics,980.00,9,East
+2023-03-04,Widget A,Electronics,1320.75,16,West
+2023-03-05,Accessory D,Electronics,240.25,3,North
+2023-03-06,Tool C,Hardware,720.00,8,South
+2023-03-07,Gadget B,Electronics,1020.50,10,East
+2023-03-08,Widget A,Electronics,1480.25,18,West
+2023-03-09,Accessory D,Electronics,225.75,3,North
+2023-03-10,Tool C,Hardware,650.50,7,South
+

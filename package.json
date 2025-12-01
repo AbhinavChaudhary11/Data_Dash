@@ -1,0 +1,26 @@
+{
+  "name": "data-dash",
+  "version": "1.0.0",
+  "description": "Data visualization dashboard with AI-powered insights",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server",
+    "shared"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:client": "cd client && npm run dev",
+    "dev:server": "cd server && npm run dev",
+    "build": "npm run build:shared && npm run build:server && npm run build:client",
+    "build:shared": "cd shared && npm run build",
+    "build:server": "cd server && npm run build",
+    "build:client": "cd client && npm run build",
+    "test": "npm run test:server",
+    "test:server": "cd server && npm test",
+    "export": "cd server && npm run export"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
